@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #ffe600;
+  --secondary-color: #17bbab;
+  --ocean-color: #1d2b53;
+  --font-main: ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  /* You can also add specific element base styles here if needed */
+  h1 {
+    font-size: 2rem;
+  }
+};
+
+/* In your main CSS file (e.g., src/styles.css) */
+
+.card {
+  @apply p-6 max-w-sm mx-auto bg-white rounded-xl shadow-lg space-y-4;
+}
+
+.btn-primary {
+  @apply bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded;
+}
+
+.btn-primary:hover {
+  /* You can mix regular CSS with @apply */
+  background-color: darkblue;
+  @apply shadow-md;
+}
+
+@media (min-width: 640px) {
+  .card {
+    @apply flex items-center space-x-4;
+  }
+}
+
+/* @import "tailwindcss/utilities"; V4 syntax uses regular @import statements */
